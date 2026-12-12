@@ -2,7 +2,7 @@
 
 > A Claude Code skill that turns raw requirement docs into a complete pre-development deliverable set — proposal → FSD/SAD/TDD/SRS → interactive prototype — and then carries the approved package through into production development. The Codech client-engagement workflow, end to end, packaged.
 
-**Version:** 1.5.0 · **License:** MIT · **Status:** Production
+**Version:** 1.6.0 · **License:** MIT · **Status:** Production
 
 ---
 
@@ -26,6 +26,10 @@ Phase 5 — Production      (master plan → gated TDD sub-plans → live system
 ```
 
 **Phases 1–4 are the pre-development engagement** (signed off by the client before any code is written). **Phase 5 is long-running production development** — a series of small, gated, test-driven sub-plans. Each phase is gated; you always wait for explicit approval before advancing.
+
+## Companion skill: `codech-lead-pipeline`
+
+Ships with this plugin (since 1.6.0). For a freelance lead (Freehunter brief), it runs the pre-sales part of this workflow in a fixed order: intake → scope analysis → Track B prototype → interactive proposal → protected share → first-outreach email. It keeps a `lead.json` state file so a new session or a cloud VM can resume, stops for the user at three points (price/timeline/rounds, deploy, sending), and carries the costing, email and screenshot rules learned on real leads. Assets: the v3 email signature and an example outreach email.
 
 ## When the skill triggers
 

@@ -1,6 +1,6 @@
-# Recipe: the handover email (pre-sales reply)
+# Recipe: the handover email (pre-sales outreach)
 
-> The message that delivers the protected share to the lead: an HTML email (and a plain-text twin for marketplace message boxes such as Freehunter) that answers the brief's application checklist and sends the reader to the interactive proposal. **Concepts, not a fixed layout:** design each email from its brief and its prototype; keep the ideas below.
+> The message that delivers the protected share to the lead (a first outreach for a marketplace post, unless the client wrote to us first): an HTML email (and a plain-text twin for marketplace message boxes such as Freehunter) that answers the brief's application checklist and sends the reader to the interactive proposal. **Concepts, not a fixed layout:** design each email from its brief and its prototype; keep the ideas below. For leads, `codech-lead-pipeline` fixes the subject, the body order and the tone, and ships the signature and a layout example.
 
 **The user sends it, never Claude.** Write the files, preview them, report. Reset the share expiry to "send date + 7 days" when the user says it is going out.
 
@@ -15,8 +15,8 @@ Until the project is confirmed the client receives **only** the interactive prop
 3. **One primary action.** A single prominent button opens the interactive proposal through the person's tracked link (`?r=<token>`). The prototype is the secondary link, with a preview image (desktop + phone composite) that also links to it. Say when the link expires and that it can be extended.
 4. **Continuity with the prototype.** Reuse the share card (`share/og-image.jpg`) as the hero, and take the button colour from the prototype's accent. Derive supporting colour from it too (for example a dark-to-accent gradient on the next-step card). The body stays light and calm (Codech neutrals) so the accent carries the eye.
 5. **Proof closest to the brief first.** Live client sites from the website portfolio (codech.co/projects/), the most similar one first, with one line on what it shows. Never list codech.co itself; follow the client-alias rules (Velora Markets for OTSO). Mention that the brief's special parts (gated forms, CRM embed) can be tried in the prototype.
-6. **A low-friction next step.** Ask for the two or three facts you need to start (CRM, domain, go-live date), offer a short call, and add a WhatsApp button with a pre-filled message: `https://wa.me/60139473347?text=<url-encoded: who, which proposal>`.
-7. **The current company signature, at full content width.** Use the latest signature from the user's signature folder (e.g. `SME100 Awards/email-signature/signature-<name>-v3-light.html`: name, company | title, logo tile, contacts, social icons, SME100 banner, confidentiality notice). Copy it as it is; do not substitute contact details.
+6. **A low-friction next step.** Offer a short video call to understand their needs (same time zone as Hong Kong); keep it an invitation, not a list of demands, and add a WhatsApp button with a pre-filled message: `https://wa.me/60139473347?text=<url-encoded: who, which proposal>`.
+7. **The current company signature, at full content width.** Use `codech-lead-pipeline/assets/signature-v3-light.html` (name, company | title, logo tile, contacts, social icons, SME100 banner, confidentiality notice). Copy it as it is; do not substitute contact details or sign as a team.
 8. **An honest footer.** One line that the prototype's brands, people and images are illustrative and partly AI-generated, and one line that the proposal and prototype are Codech IP for evaluation only.
 
 ## Email-safe build rules
@@ -45,7 +45,7 @@ Each deploy uploads the **whole** folder: never deploy a partial copy, or older 
 
 ## Files
 
-`leads/<lead>/email/reply-email.html` and `reply-email.txt` (same content: subject, links, the answer rows, next step, signature details).
+`leads/<lead>/email/outreach-email.html` and `outreach-email.txt` (`reply-email.*` only when answering a message the client sent us) (same content: subject, links, the answer rows, next step, signature details).
 
 ## Verify
 

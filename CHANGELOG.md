@@ -136,6 +136,14 @@ Initial release. Extracted from the JY Global AI Portal proposal engagement (Q2 
 
 ## codech-project-superpower
 
+### [1.6.0] — 2026-12-13
+
+**Added:**
+- New skill `codech-lead-pipeline` (ships with this plugin): runs one freelance lead from brief to a send-ready outreach email. A `lead.json` state file so a new session or a wiped cloud VM resumes without re-asking; stages with three user gates (price/timeline/rounds right after the scope analysis, deploy, the user sends); interactive proposal rules (only priced items selectable, add-on modules as a 另行報價 list with screenshots and deep links, one set of numbers, screenshot regeneration map); the first-outreach email recipe (subject, body order, tone, portfolio list); change-request and verify rules; common mistakes. Assets: the v3 email signature and an anonymised example email. Baseline-tested on fresh agents without and with the skill.
+
+**Changed:**
+- `recipes/handover-email.md`: the email is a first outreach unless the client wrote first; files `outreach-email.*`; signature from `codech-lead-pipeline/assets/`; next step is an invitation to a call.
+
 ### [1.5.0] — 2026-12-12
 
 **Added:**
