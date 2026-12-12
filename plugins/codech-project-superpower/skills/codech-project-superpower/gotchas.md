@@ -265,7 +265,7 @@ animate={{ scale: 1.1, y: 10, opacity: 1 }}
 
 **Cause:** `codech-email-assets` was deployed from a partial folder; each Pages deploy replaces the whole site.
 
-**Fix:** Always deploy the full `brand/email-assets/` folder. A brand-new file can 404 for a minute after deploying; re-check before changing anything.
+**Fix:** Always deploy the full `email-assets/` folder of `codech-leads` with `bash scripts/deploy-email-assets.sh`, and keep every lead's images on `main` too. A brand-new file can 404 for a minute after deploying; re-check before changing anything.
 
 ### Interactive proposal screenshot is blank
 

@@ -34,11 +34,10 @@ Until the project is confirmed the client receives **only** the interactive prop
 
 ## Image hosting
 
-Cloudflare Pages project `codech-email-assets` (https://codech-email-assets.pages.dev). Source folder in the Codech Marketing repo: `brand/email-assets/`, one folder per lead (`<lead>-<yymm>/hero.jpg`, `prototype.jpg`) plus `brand/` (logos, `whatsapp-ink.png`).
+Cloudflare Pages project `codech-email-assets` (https://codech-email-assets.pages.dev). Source folder: `email-assets/` in the private repo `devcodech/codech-leads` (moved from Codech Marketing `brand/email-assets/` on 2026-12-13), one folder per lead (`<lead>-<yymm>/hero.jpg`, `prototype.jpg`) plus `brand/` (logos, `whatsapp-ink.png`).
 
 ```bash
-cd brand && npx wrangler pages deploy email-assets --project-name codech-email-assets --branch main --commit-dirty=true
-for p in <lead>-<yymm>/hero.jpg <lead>-<yymm>/prototype.jpg; do curl -s -o /dev/null -w "%{http_code} $p\n" https://codech-email-assets.pages.dev/$p; done
+bash scripts/deploy-email-assets.sh   # in codech-leads: deploys the whole folder, then curls every image
 ```
 
 Each deploy uploads the **whole** folder: never deploy a partial copy, or older leads' images disappear from emails already sent. A new file can 404 for a minute after deploy; re-check before worrying.

@@ -143,6 +143,7 @@ Initial release. Extracted from the JY Global AI Portal proposal engagement (Q2 
 
 **Changed:**
 - `recipes/handover-email.md`: the email is a first outreach unless the client wrote first; files `outreach-email.*`; signature from `codech-lead-pipeline/assets/`; next step is an invitation to a call.
+- Lead work and email images now live in the private repo `devcodech/codech-leads` (`leads/`, `email-assets/`, `scripts/deploy-email-assets.sh`); the skill and the email recipe point there.
 
 ### [1.5.0] — 2026-12-12
 
