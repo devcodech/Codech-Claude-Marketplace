@@ -15,7 +15,7 @@ Required skills: `codech-project-superpower`, `codech-client-proposal`, `design-
 
 ## The lead state file
 
-Create `leads/<yyyy-mm-dd>-<client-slug>/lead.json` first; read it first when resuming. Update it at the end of every stage. A new session (or a wiped cloud VM) continues from it and never re-asks a recorded decision.
+Lead work lives in the private repo `devcodech/codech-leads` (clone it if the working directory is not that repo). Create `leads/<yyyy-mm-dd>-<client-slug>/lead.json` first, on branch `lead/<client-slug>`; read it first when resuming. Update it at the end of every stage. A new session (or a wiped cloud VM) continues from it and never re-asks a recorded decision.
 
 ```json
 {
@@ -107,7 +107,7 @@ Recommend from these; say which one you anchored on.
 
 **Portfolio (live client sites only):** abu.org.my (first for event, media or registration briefs), chezchoux.com.hk (HK bilingual brand), felli.my, coway-offer.my, truckgearnation.com. Never codech.co. OTSO is never named; its alias Velora Markets has no live link, so it does not qualify as a live URL. Source of truth: codech.co/projects/.
 
-**Images:** `brand/email-assets/<client-slug>-<yymm>/` in the Codech Marketing repo, deploy the whole `brand/email-assets` folder (needs the full repo checkout). When an image is replaced under the same name, bump `?v=N` in the email and in `lead.json`.
+**Images:** `email-assets/<client-slug>-<yymm>/` in `codech-leads`; deploy with `bash scripts/deploy-email-assets.sh` (deploys the whole folder and checks every image returns 200). Commit new images to `main` as well as the lead branch, so the next deploy from any branch still includes them. When an image is replaced under the same name, bump `?v=N` in the email and in `lead.json`.
 
 ### English labels
 
