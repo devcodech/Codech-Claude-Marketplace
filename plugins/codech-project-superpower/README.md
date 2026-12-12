@@ -2,7 +2,7 @@
 
 > A Claude Code skill that turns raw requirement docs into a complete pre-development deliverable set — proposal → FSD/SAD/TDD/SRS → interactive prototype — and then carries the approved package through into production development. The Codech client-engagement workflow, end to end, packaged.
 
-**Version:** 1.6.0 · **License:** MIT · **Status:** Production
+**Version:** 1.6.1 · **License:** MIT · **Status:** Production
 
 ---
 

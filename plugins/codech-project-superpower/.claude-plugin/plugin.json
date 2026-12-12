@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "codech-project-superpower",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "description": "Codech Project Superpower — end-to-end engagement workflow: requirement docs → proposal (MD/HTML/PDF, compact mode for small leads) → FSD/SAD/TDD/SRS → interactive prototype (Track A: React + shadcn + Framer Motion app UI; Track B: taste-skill + Codex imagegen experience pages, shared as a protected client link) → production development (master plan + gated TDD sub-plans, prototype as pixel-diff contract).",
   "author": {
     "name": "Codech",
